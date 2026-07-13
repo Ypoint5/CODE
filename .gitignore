@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Logs
+logs/*.log
+*.log
+
+# Secrets and env files
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+*.p12
+*.pfx
+secrets/
+credentials/
+tokens/
+cookies/
+
+# Data
+data/raw/*
+data/processed/*
+data/uploads/*
+data/vector_store/*
+*.sqlite
+*.sqlite3
+*.db
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/source_registry.jsonl
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Build
+dist/
+build/
+*.egg-info/
+
+# Local documents and generated artifacts
+try/
+tmp/
+output/
+.playwright-cli/
+PROJECT_FILES/
+
+# Local database sidecars, backups, prompts, and UI snapshots
+data/backups/
+data/local_prompts/
+data/ui_data/*
+!data/ui_data/.gitkeep
+data/*.sqlite3-*
+
+# Cache and incremental state
+data/cache/*
+data/state/*
+!data/cache/.gitkeep
+!data/state/.gitkeep
+!data/state/README_STATE.md
